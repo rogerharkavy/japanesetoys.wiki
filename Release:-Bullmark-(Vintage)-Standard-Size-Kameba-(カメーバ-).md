@@ -1,6 +1,6 @@
 # About
 
-- Character from *Gezora, Ganime, Kameba: Kessen! Nankai no Daikaiju*, initially released in English as *Yog: Monster from Space* and later as *Space Amoeba*.
+- Character from *Gezora, Ganime, Kameba: Kessen! Nankai no Daikaiju* (ゲゾラ・ガニメ・カメーバ 決戦! 南海の大怪獣), initially released in English as *Yog: Monster from Space* and later as *Space Amoeba*.
 - Standard size, 23 cm/9 in tall.
 - At least four distinct variants are known.
 
