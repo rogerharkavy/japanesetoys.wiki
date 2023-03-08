@@ -16,3 +16,4 @@ TBD
 - https://wikizilla.org/wiki/Kamoebas - Kameobas entry at Wikizilla
 - https://www.instagram.com/p/CFnvLWsn9Vw/ - Instagram post from kaijuhoarder showing showing four variants
 - https://www.instagram.com/p/CFnvYJOnrpK/ - Instagram post from kaijuhoarder showing Kameba with Ganime and Gezora
+- http://clubtokyo.org/site/showManufactuerByCharacter?characterId=156 - Kameba at Club Tokyo
