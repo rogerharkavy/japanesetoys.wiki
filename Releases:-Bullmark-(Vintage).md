@@ -21,7 +21,7 @@
 - Mechagodzilla (メカゴジラ)
 - Gezora (ゲゾラ)
 - Ganime (ガニメ)
-- [Kameba (カメーバ )](Release:-Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
+- [Kameba (カメーバ )](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
 
 # Ultraseven Characters
 
