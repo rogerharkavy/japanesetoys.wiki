@@ -37,3 +37,4 @@ TBD
 - http://www.marusan-usa.com/ - Marusan USA (not currently updated, has English-language History section)
 - https://www.americanantiquities.com/Journal%20Articles/TheHistoryoftheMarusanCompany.html - American Antiquities: The History of the Marusan Company
 - http://skullbrain.org/bb/index.php?threads/dinos-dinos-dinos.13537/" - Skullbrain: DINOS! DINOS DINOS!
+- http://clubtokyo.org/site/showCategoryByManufacturer?manufacturerId=7 - Marusan on Club Tokyo
