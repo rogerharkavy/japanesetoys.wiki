@@ -21,7 +21,7 @@
 - Mechagodzilla (メカゴジラ)
 - Gezora (ゲゾラ)
 - Ganime (ガニメ)
-- [Kameba (カメーバ )](/manufacturers/bullmark-vintage/releases/kameba-standard)
+- [Kameba (カメーバ )](Release:-Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
 
 # Ultraseven Characters
 
@@ -38,7 +38,7 @@
 - Alien Godola (ゴドラ星人)
 - Alien Pegassa (ペガッサ星人)
 - Alien Metron (メトロン星人)*
-- [Alien Icarus (イカルス星人)*](/manufacturers/bullmark-vintage/releases/alien-icarus-standard)
+- [Alien Icarus (イカルス星人)*](Release:-Bullmark-Standard-Size-Alien-Icarus-(イカルス星人))
 - Alien Bell (ベル星人)
 - King Joe (キングジョー)*
 - U-Tom (ユートム)*
