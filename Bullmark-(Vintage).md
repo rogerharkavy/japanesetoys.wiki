@@ -42,7 +42,7 @@ In 2009, the Popy reissue series ended, and the Bullmark brand was relaunched by
 
 # Acknowledgements
 
-*Thank you to Eiji Kaminaga of Marusan for providing source material for this article.* 
+Thank you to Eiji Kaminaga of Marusan for providing source material for this article.
  
 # Releases
 
