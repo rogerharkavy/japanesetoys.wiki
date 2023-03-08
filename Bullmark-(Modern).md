@@ -1,4 +1,4 @@
-(For information about the original company founded in the 1960s, see the [Bullmark (Vintage)](bullmark-vintage) article.)
+(For information about the original company founded in the 1960s, see the [Bullmark (Vintage)](Bullmark-(Vintage)) article.)
 
 In 2009, the **Bullmark** brand was relaunched by Saburo Ishizuki. 
 
