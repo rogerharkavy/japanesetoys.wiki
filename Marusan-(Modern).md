@@ -1,4 +1,4 @@
-(For information about the company's history from the 1920s to the 1990s, see the [Marusan (Vintage)](/manufacturers/marusan-vintage) article.)
+(For information about the company's history from the 1920s to the 1990s, see the [Marusan (Vintage)](Marusan-(Vintage)) article.)
 
 In 1997, a line of kaiju sofubi reissues was launched by **Marusan** President Kazuo Ishida. In 2003, after Ishida's passing, Eiji Kaminaga became president of Marusan.
 
@@ -33,3 +33,4 @@ TBD
 - https://twitter.com/marusankaminaga - @marusankaminaga on Twitter
 - https://www.facebook.com/Marusan-Toys-%E3%83%9E%E3%83%AB%E3%82%B5%E3%83%B3-211535738955880/ - Marusan Toys on Facebook
 - https://en.wikipedia.org/wiki/Marusan_Sh%C5%8Dten - Wikipedia entry for Marusan
+- http://clubtokyo.org/site/showCategoryByManufacturer?manufacturerId=7 - Marusan on Club Tokyo
