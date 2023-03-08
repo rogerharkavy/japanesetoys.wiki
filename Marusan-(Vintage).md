@@ -20,7 +20,7 @@ Eventually, the second kaiju boom of the 1970s died out with the end of the Godz
 
 Minoru Ishida passed away in 1987, and his wife Aiko Ishida was appointed as president. In 1990, their son Kazuo Ishida became the president.
 
-In 1997, a line of kaiju sofubi reissues was launched by Kazuo Ishida. In 2003, after Ishida's passing, Eiji Kaminaga became president of Marusan. (See the [Marusan (Modern)](/manufacturers/marusan-modern) article.)
+In 1997, a line of kaiju sofubi reissues was launched by Kazuo Ishida. In 2003, after Ishida's passing, Eiji Kaminaga became president of Marusan. (See the [Marusan (Modern)](Marusan-(Modern)) article.)
 
 # Acknowledgements
 
