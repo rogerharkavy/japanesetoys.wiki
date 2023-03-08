@@ -1,7 +1,7 @@
 # Vintage
-- Marusan (Vintage)
-- Bullmark (Vintage)
+- [Marusan (Vintage)](Marusan-(Vintage))
+- [Bullmark (Vintage)](Bullmark-(Vintage))
 
 # Modern
-- Marusan (Modern)
-- [Bullmark (Modern)](https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Modern))
+- [Marusan (Modern)](Marusan-(Modern))
+- [Bullmark (Modern)](Bullmark-(Modern))
