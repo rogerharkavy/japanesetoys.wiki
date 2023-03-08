@@ -27,7 +27,7 @@ TBD
 
 # Links
 
-- http://www.marusan-toy.com/ - Marusan Official Website*</a>
+- http://www.marusan-toy.com/ - Marusan Official Website
 - https://www.youtube.com/channel/UCQkVn7pRl4x7-IIJ4HUvpEw - マルサンＴＶ on YouTube
 - https://www.instagram.com/marusan_kaminaga/ - @marusan_kaminaga on Instagram
 - https://twitter.com/marusankaminaga - @marusankaminaga on Twitter
