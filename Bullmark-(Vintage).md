@@ -1,4 +1,4 @@
-(For information about Marusan, the predecessor to Bullmark, see the [Marusan (Vintage)](/manufacturers/marusan-vintage) article.)
+(For information about Marusan, the predecessor to Bullmark, see the [Marusan (Vintage)](Marusan-(Vintage)) article.)
 
 In 1969, former **Marusan** employees Kotaro Ishida, Saburo Ishizuki, and Yutaka Shibata founded the company **Bullmark**. Marusan’s character licenses from Toho and Tsuburaya were transferred to the new company, and a similar business arrangement to Marusan's was established between Bullmark and sofubi manufacturer **Shimada Toy**.
 
