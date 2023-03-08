@@ -1,1 +1,1 @@
-Welcome to the japanesetoys wiki! Look to the right to see what's been built so far.
+Welcome to the japanesetoys wiki! See the Pages listing to read what's been written so far.
