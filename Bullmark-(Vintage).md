@@ -55,4 +55,5 @@ TBD
 - http://www.toyboxdx.com/datafiles/data/ark/ - ToyboxDX Data File: Ark
 - http://www.toyboxdx.com/infolibrary/translations/ishizuki.php - ToyboxDX: The Third Company: Ark
 - http://skullbrain.org/bb/index.php?threads/fresh-meat-questions-ark-orange-etc.15375/ - Skullbrain: Fresh Meat Questions: Ark, Orange etc
+- http://skullbrain.org/bb/index.php?threads/hawaii-kaiju.319/#post-567806 - Interview with Saburo Ishizuki from Hyper Hobby Dash 6, translated by Matt Alt
 - http://www.ultrakaijyu.com/Treatise/Treatise.html - Ultrakaijyu.com: Treatise section (essays on Ultraman kaiju figures and reissues)
