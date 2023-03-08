@@ -1,3 +1,5 @@
+![Portrait](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-portrait.jpg)
+
 # About
 
 - Character from *Gezora, Ganime, Kameba: Kessen! Nankai no Daikaiju* (ゲゾラ・ガニメ・カメーバ 決戦! 南海の大怪獣), initially released in English as *Yog: Monster from Space* and later as *Space Amoeba*.
@@ -8,7 +10,11 @@
 
 ## Gray Variant
 
-TBD
+![Front](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-front.jpg)
+![Left](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-left.jpg)
+![Right](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-right.jpg)
+![Back](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-back.jpg)
+![Feet](https://github.com/rogerharkavy/japanesetoys/blob/main/bullmark-kameba-standard-gray-feet.jpg)
 
 # Links
 
