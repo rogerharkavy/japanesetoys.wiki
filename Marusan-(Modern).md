@@ -33,4 +33,4 @@ TBD
 - https://twitter.com/marusankaminaga - @marusankaminaga on Twitter
 - https://www.facebook.com/Marusan-Toys-%E3%83%9E%E3%83%AB%E3%82%B5%E3%83%B3-211535738955880/ - Marusan Toys on Facebook
 - https://en.wikipedia.org/wiki/Marusan_Sh%C5%8Dten - Wikipedia entry for Marusan
-- http://clubtokyo.org/site/showCategoryByManufacturer?manufacturerId=7 - Marusan on Club Tokyo
+- http://clubtokyo.org/site/showCategoryByManufacturer?manufacturerId=113 - Marusan Modern on Club Tokyo
