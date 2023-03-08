@@ -38,7 +38,7 @@ In the early 2000s, Bandai released scaled-down replicas of Bullmark Ultra Serie
 
 Shortly afterwards, **Iwakura** (イワクラ) released similar replicas of Toho Kaiju figures called *Iwakura Godzilla Bullmark Legends*, also sold as candy toys.
 
-In 2009, the Popy reissue series ended, and the Bullmark brand was relaunched by Saburo Ishizuki. (See the [Bullmark (Modern)](/manufacturers/bullmark-modern) article.)
+In 2009, the Popy reissue series ended, and the Bullmark brand was relaunched by Saburo Ishizuki. (See the [Bullmark (Modern)](Bullmark-(Modern)) article.)
 
 # Acknowledgements
 
