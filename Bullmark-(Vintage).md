@@ -49,6 +49,7 @@ Thank you to Eiji Kaminaga of Marusan for providing source material for this art
 TBD
 
 # Links
+
 - https://en.wikipedia.org/wiki/Bullmark - Wikipedia entry for Bullmark
 - https://www.youtube.com/watch?v=vMyRKx2ngBA- YouTube: Interview of Saburo Ishizuki by Eiji Kaminaga
 - http://toyboxdx.com/datafiles/data/bullmark/ - ToyboxDX Data File: Raging Bullmark
