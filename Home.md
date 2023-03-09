@@ -9,5 +9,5 @@ Welcome to the japanesetoys wiki!
 
 # Toys
 
-[Bullmark (Vintage) Standard Size Kameba (カメーバ-)](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
-[Bullmark Standard Size Alien Icarus (イカルス星人)](Bullmark-Standard-Size-Alien-Icarus-(イカルス星人))
+- [Bullmark (Vintage) Standard Size Kameba (カメーバ-)](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
+- [Bullmark Standard Size Alien Icarus (イカルス星人)](Bullmark-Standard-Size-Alien-Icarus-(イカルス星人))
