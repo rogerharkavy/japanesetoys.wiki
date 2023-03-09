@@ -86,7 +86,7 @@ Thank you to Eiji Kaminaga of Marusan for providing source material for this art
 - Alien Godola (ゴドラ星人)
 - Alien Pegassa (ペガッサ星人)
 - Alien Metron (メトロン星人)*
-- [Alien Icarus (イカルス星人)*](Bullmark-Standard-Size-Alien-Icarus-(イカルス星人))
+- [Alien Icarus (イカルス星人)*](Bullmark-(Vintage)-Standard-Size-Alien-Icarus-(イカルス星人))
 - Alien Bell (ベル星人)
 - King Joe (キングジョー)*
 - U-Tom (ユートム)*
