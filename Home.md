@@ -11,3 +11,8 @@ Welcome to the japanesetoys wiki!
 
 - [Bullmark (Vintage) Standard Size Kameba (カメーバ-)](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
 - [Bullmark (Vintage) Standard Size Alien Icarus (イカルス星人)](Bullmark-(Vintage)-Standard-Size-Alien-Icarus-(イカルス星人))
+
+# Characters
+
+- King Godzilla / King Godoras / King Godras (キングゴジラ / キングゴドラス)
+
