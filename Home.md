@@ -14,5 +14,5 @@ Welcome to the japanesetoys wiki!
 
 # Characters
 
-- King Godzilla / King Godoras / King Godras (キングゴジラ / キングゴドラス)
+- [King Godzilla / King Godoras / King Godras (キングゴジラ / キングゴドラス)](King Godzilla / King Godoras / King Godras (キングゴジラ / キングゴドラス))
 
