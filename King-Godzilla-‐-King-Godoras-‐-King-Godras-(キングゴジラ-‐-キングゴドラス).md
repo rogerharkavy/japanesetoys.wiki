@@ -42,6 +42,8 @@ Mandarake listings for modern King Godras toys:
 
 Articles about the history of Marusan and Bullmark:
 
+[Bullmark (Vintage)](Bullmark-(Vintage))
+
 https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Vintage)
 https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Modern)
 https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Vintage)
