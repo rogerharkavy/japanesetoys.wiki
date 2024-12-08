@@ -40,13 +40,6 @@ Mandarake listings for modern King Godras toys:
 * First 350 Series (23cm tall) Classic reissue: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1220797967
 * First 450 Series (30cm tall) Classic reproduction: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1233356682
 
-Articles about the history of Marusan and Bullmark:
-
-* [Marusan (Vintage)](Marusan-(Vintage))
-* [Marusan (Modern)](Marusan-(Modern))
-* [Bullmark (Vintage)](Bullmark-(Vintage))
-* [Bullmark (Modern)](Bullmark-(Modern))
-
 Relevant Skullbrain posts with images, if you find more please post them to this thread and I will add them to this post:
 
 * http://skullbrain.org/bb/index.php?threads/2-headed-ghidrah-and-more.8202/#post-103580
@@ -55,3 +48,10 @@ Relevant Skullbrain posts with images, if you find more please post them to this
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928040
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928069
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-101#post-945200
+
+Articles about the history of Marusan and Bullmark:
+
+* [Marusan (Vintage)](Marusan-(Vintage))
+* [Marusan (Modern)](Marusan-(Modern))
+* [Bullmark (Vintage)](Bullmark-(Vintage))
+* [Bullmark (Modern)](Bullmark-(Modern))
