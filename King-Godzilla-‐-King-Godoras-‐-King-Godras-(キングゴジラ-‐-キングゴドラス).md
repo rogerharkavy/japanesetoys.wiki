@@ -42,15 +42,10 @@ Mandarake listings for modern King Godras toys:
 
 Articles about the history of Marusan and Bullmark:
 
-[Marusan (Vintage)](Marusan-(Vintage))
-[Marusan (Modern)](Marusan-(Modern))
-[Bullmark (Vintage)](Bullmark-(Vintage))
-[Bullmark (Modern)](Bullmark-(Modern))
-
-https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Vintage)
-https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Modern)
-https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Vintage)
-https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Modern)
+* [Marusan (Vintage)](Marusan-(Vintage))
+* [Marusan (Modern)](Marusan-(Modern))
+* [Bullmark (Vintage)](Bullmark-(Vintage))
+* [Bullmark (Modern)](Bullmark-(Modern))
 
 Relevant Skullbrain posts with images, if you find more please post them to this thread and I will add them to this post:
 
