@@ -1,6 +1,6 @@
-After last week’s Five Points Fest, several people were asking about the history of the King Godras figures we had on the table. A lot of this is spread throughout different threads on the BBS, but I figured I’d get all of the information in one place.
+King Godzilla, now known as King Godoras or King Godras, is a Marusan Original Kaiju (or Marumon) character.
 
-King Godzilla (キングゴジラ)
+# King Godzilla (キングゴジラ)
 
 In 1969, after the bankruptcy of the first incarnation of Marusan, a new company called Marusan Co. Ltd. was established by Minoru Ishida, the son of one of the original company’s founders. Ishida wanted to get back into the business of producing kaiju sofubi toys, but he had one major stumbling block: a lack of viable licenses. The licenses for Toho’s Godzilla and Tsuburaya’s Ultraman had been transferred to the Bullmark company after the original Marusan’s bankruptcy.
 
@@ -12,9 +12,9 @@ An unusual bootleg of the 40 cm toy with the name “Banana Oil” scrawled on t
 
 Here is a Tokyo Toy Banzai video featuring Eiji Kaminaga, the president of the modern Marusan company, talking about the history of the Marusan Ultra Monsters and the possible origin of the name "Banana Oil":
 
-[MEDIA=youtube]wvPhASI6Bq8[/MEDIA]
+https://www.youtube.com/watch?v=wvPhASI6Bq8
 
-King Godras (キングゴドラス)
+# King Godras (キングゴドラス)
 
 The modern Marusan company’s first vinyl figures released in the 1990s were reissues of the Marusan's Ultra Monsters figures. Marusan eventually began referring to these monster designs collectively as "Marumon," and uses the label "Classic" to describe the vintage sculpting style. All of these reissues were created by making duplicates from vintage production toys and making molds from these duplicates.
 
@@ -24,27 +24,34 @@ The 2020s brought two additional King Godras figures. One was a reissue of the 2
 
 All three of these figures continue to be sold in multiple vinyl colors and paint variations in Japan and overseas. More versions of King Godras as well as other Marumon are coming.
 
-Links
+# Links
 
 Mandarake listings for vintage King Godzilla toys:
-Blue finger puppet: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1216408179
-Red finger puppet: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1154047647
-23 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1108353596
-40 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1170815983
-50 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1063864320
+
+* Blue finger puppet: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1216408179
+* Red finger puppet: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1154047647
+* 23 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1108353596
+* 40 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1170815983
+* 50 cm figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1063864320
+
 Mandarake listings for modern King Godras toys:
-First TEDEROS Series 23cm Conpora figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1179399727
-First 350 Series (23cm tall) Classic reissue: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1220797967
-First 450 Series (30cm tall) Classic reproduction: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1233356682
+
+* First TEDEROS Series 23cm Conpora figure: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1179399727
+* First 350 Series (23cm tall) Classic reissue: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1220797967
+* First 450 Series (30cm tall) Classic reproduction: https://order.mandarake.co.jp/order/detailPage/item?itemCode=1233356682
+
 Articles about the history of Marusan and Bullmark:
+
 https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Vintage)
 https://github.com/rogerharkavy/japanesetoys/wiki/Marusan-(Modern)
 https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Vintage)
 https://github.com/rogerharkavy/japanesetoys/wiki/Bullmark-(Modern)
+
 Relevant Skullbrain posts with images, if you find more please post them to this thread and I will add them to this post:
-http://skullbrain.org/bb/index.php?threads/2-headed-ghidrah-and-more.8202/#post-103580
-http://skullbrain.org/bb/index.php?threads/kittyfire-and-friends.8137/page-5#post-106263
-http://skullbrain.org/bb/index.php?threads/kittyfire-and-friends.8137/page-6#post-106569
-http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928040
-http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928069
-http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-101#post-945200
+
+* http://skullbrain.org/bb/index.php?threads/2-headed-ghidrah-and-more.8202/#post-103580
+* http://skullbrain.org/bb/index.php?threads/kittyfire-and-friends.8137/page-5#post-106263
+* http://skullbrain.org/bb/index.php?threads/kittyfire-and-friends.8137/page-6#post-106569
+* http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928040
+* http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928069
+* http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-101#post-945200
