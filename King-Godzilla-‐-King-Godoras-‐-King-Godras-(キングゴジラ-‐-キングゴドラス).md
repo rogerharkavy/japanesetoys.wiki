@@ -48,6 +48,7 @@ Relevant Skullbrain posts with images, if you find more please post them to this
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928040
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-91#post-928069
 * http://skullbrain.org/bb/index.php?threads/strange-or-rare-yahoo-auctions-post-here-after-theyre-over.13925/page-101#post-945200
+* http://skullbrain.org/bb/index.php?threads/a-marusan-king-godzilla-king-godoras-king-godras-explainer.55868/ (a copy of this article plus discussion)
 
 Articles about the history of Marusan and Bullmark:
 
