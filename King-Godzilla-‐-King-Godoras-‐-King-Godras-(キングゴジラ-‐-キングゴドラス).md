@@ -6,7 +6,7 @@ In 1969, after the bankruptcy of the first incarnation of Marusan, a new company
 
 Ishida’s solution was to launch Marusan’s own line of original kaiju designs called Marusan's Ultra Monsters. Like other “pachi” (a slang term for bootleg or knockoff) toys of the time that were more or less unauthorized copies of licensed characters, the likenesses and names of these new Marusan monsters deliberately evoked the Toho and Tsuburaya characters that were already known to children, but one particularly brazen example stood out, a reptilian creature dubbed King Godzilla.
 
-King Godzilla was released in four formats: a small finger puppet, a 23 cm tall "standard size" figure, a 40 cm tall figure whose height and sculpt was a deliberate challenge to the 30 cm Bullmark "giant size" Godzilla, and a towering 50 cm toy.
+King Godzilla was released in four formats: a riding toy, a small finger puppet, a 23 cm tall "standard size" figure, a 40 cm tall figure whose height and sculpt was a deliberate challenge to the 30 cm Bullmark "giant size" Godzilla, and a towering 50 cm toy.
 
 An unusual bootleg of the 40 cm toy with the name “Banana Oil” scrawled on the foot in English circulated some time afterwards. Some copies of the toy had a lamp installed so that the figure would light up.
 
