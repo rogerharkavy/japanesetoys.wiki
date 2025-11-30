@@ -34,11 +34,11 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **01: King Joe (Version 2)**: This is the second, later version of King Joe. For some reason, Ark felt the need to totally rework the toy by repainting the head and replacing the thighs and forearms with chunky red plastic pieces. The effect of the change is underwhelming -- where the first version has a subtle, understated charm, the "remake" manages to look like Ultra-Kaiju by way of Bozo the Clown. Both versions were available in Japan, but only this second version made it to U.S. shelves.
 
-  * Images: box
+  * Images: [box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingjoe-version2-box.jpg)
 
 * **02: Mecha Baltan Seijin**: "Mecha Baltan" was kind of an odd choice for the name of this toy, as it's the most accurately non-mechanical portrayal of the bunch. It also looks nothing like the actual "Mecha-Baltan" that appeared in later episodes of the Ultraman series. Whatever. In any event, although it's a relatively common piece in the 'States, it's highly sought after in Japan.
 
-  * Images: toy, inner box, box, U.S. box, U.S. box back
+  * Images: [toy](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-toy.jpg), [inner box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-innerbox.jpg), [box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-box-japan.jpg), [U.S. box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-box-us.jpg), [U.S. box back](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-box-us-back.jpg)
 
 * **03: Mecha Black King**: Saddled with the unlikely nickname of "Yojimbo-Kaiju" ("Bodyguard Monster"), Black King is one of the rarest pieces in the Ark lineup. It also features an extremely fragile waist joint that is very, very easily broken. The upper torso rotates when a gear on his stomach is turned. The angular, aggressive sculpt of the head is satisfyingly fierce.
 
