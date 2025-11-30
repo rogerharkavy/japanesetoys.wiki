@@ -25,7 +25,7 @@ Welcome to the japanesetoys wiki!
 - Ansony
 - Aoshin
 - Apex
-- [Ark (English)](Ark-(English))
+- [Ark (English)](Datafile---Ark-(English))
 - [Ark (日本語)](Ark-(日本語))
 - Banso
 - Big Bear
