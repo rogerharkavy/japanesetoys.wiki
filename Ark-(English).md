@@ -17,7 +17,7 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **01: King Joe (Version 1)**: King Joe was produced in two variations. This first version is a decent rendition of the famed Ultraman villain, although it doesn't disassemble as the more accurate Popy version does. This piece was the first of the Ark diecasts and is the only one of the series to be sold in a solid box without a window. It was only available in a Japanese-language box.
 
-* > Images: toy, box
+* * Images: toy, box
 
 * **01: King Joe (Version 2)**: This is the second, later version of King Joe. For some reason, Ark felt the need to totally rework the toy by repainting the head and replacing the thighs and forearms with chunky red plastic pieces. The effect of the change is underwhelming -- where the first version has a subtle, understated charm, the "remake" manages to look like Ultra-Kaiju by way of Bozo the Clown. Both versions were available in Japan, but only this second version made it to U.S. shelves.
 
