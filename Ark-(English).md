@@ -46,7 +46,7 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **03: Mecha Red King**: Just as with Black King, Red King's waist-joint is exceedingly fragile. In fact, this difficult-to-find toy is said to be a "brother piece" to Black King (and even features a nearly identical serial number), but there is very little common mold-use between the two besides the waist and biceps. Red King's eight-chambered, dial-actuated gatling missile launcher is a perennial favorite. Although Ark gave him the ferocious-sounding nickname of "Skull Monster," his head actually resembles that of a cow or sheep....
 
-  * Images: toy, toy - color variation, box
+  * Images: [toy](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-toy.jpg), [toy - color variations](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-toy.jpg), [box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-box.jpg)
 
 * **04: Mecha Gomora**: This is quite possibly the most abstract portrayal out of the entire bunch. Gomora's hands have been replaced with shovels, his neck can extend to twice its length, and the body features a tiny (and easily broken) spring-powered car that can attach to the chest. The name can also be romanized as "Gomola."
 
