@@ -30,7 +30,7 @@ Welcome to the japanesetoys wiki!
 - Banso
 - Big Bear
 - [Bullmark (English)](Datafile-‐-Bullmark-(English))
-- [Bullmark (日本語)}(Datafile-‐-Bullmark-(日本語))
+- [Bullmark (日本語)](Datafile-‐-Bullmark-(日本語))
 - Clover
 - Eidai
 - Fuji
