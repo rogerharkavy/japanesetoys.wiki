@@ -50,7 +50,7 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **04: Mecha Gomora**: This is quite possibly the most abstract portrayal out of the entire bunch. Gomora's hands have been replaced with shovels, his neck can extend to twice its length, and the body features a tiny (and easily broken) spring-powered car that can attach to the chest. The name can also be romanized as "Gomola."
 
-  * Images: toy
+  * Images: [toy](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechagomora-toy.jpg)
 
 * **04: King Kong**: Although it was sold in the USA under the generic name of "Mech-Gorilla," in Japan this piece was a licensed portrayal of the famous American monster. It is also the only piece in the Ark lineup that is not related to the Ultraman series. The American version did not include the ball-and-chain accessory. King Kong is also the main piece of circumstantial evidence linking Ark to Bullmark: the license info in the Ark catalog lists Takara and Mego as copyright holders, with Bullmark as the producer.
 
