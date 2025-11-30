@@ -16,7 +16,7 @@ Consider the bizarre **King Kong** piece. As if to highlight his primitive natur
 
 The original Japanese packaging for the Ark diecasts is incredibly colorful and playful. The backs of the boxes showed various ways of combining the characters, complete with silly descriptive captions (such as "I'm good at being a bad boy!" and "What a weirdo!") [Ark logos]The full series of Arklon diecasts were also sold in the USA by the late, great **Marukai Trading Company**. With the exception of being repackaged in English boxes, the toys were nearly identical to their Japanese counterparts.
 
-![Ark catalog insert.](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-catalog)
+![Ark catalog insert.](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-catalog.jpg)
 
 # Toy List
 
