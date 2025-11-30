@@ -46,7 +46,7 @@
 
 * **03: Mecha Black King**: このメカブラックキングは頭が角張っていて、なんだか「用心棒怪獣」というすごいニックネームもつけて、アークロンの中の一番激しい姿だ。けれど、胴体の回転関節がものすごく壊れやすくて、衝撃を受けたらパッケージの中でも壊れる。箱に「破損注意！」と書きたいもの。
 
-  * イメージ: 玩具, 箱の中身, 箱, 箱の裏
+  * イメージ: [玩具](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-toy.jpg), [箱の中身](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-innerbox.jpg), [箱](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box.jpg), [箱の裏](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box-back.jpg), [玩具 - カラーバリエーション](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-toy.jpg), [箱 - カラーバリエーション](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box-variations.jpg)
 
 * **03: Mecha Red King**: メカレッドキングはアメリカでは一番人気のあるアークロンだ。アークは「どくろ怪獣」というニックネームをつけたが、頭はどくろというより、羊か牛のようにみえる。ブラックキングから開発されたようで、商品番号も同じである。兄貴分のブラックキングと同じように、胴体の関節が壊れやすすぎる。
 
