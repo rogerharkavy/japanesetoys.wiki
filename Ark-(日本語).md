@@ -58,4 +58,4 @@
 
 * **04: King Kong**: キングコングはアメリカでも有名だけど、残念ながら輸入会社は著作権が取れなかったので、この玩具を「メカゴリラ」というノーブランドで発売した。日本で発売されたバージョンには鉄の玉がついたチェーンパーツ (囚人用チェーンのようなもの)が入っていたが、「メカゴリラ」のパッケージには入っていなかった。
 
-  * イメージ: 玩具, 箱の裏, U.S.箱, U.S.箱の裏
+  * イメージ: [玩具](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingkong-toy.jpg), [箱の裏](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingkong-box-back.jpg), [U.S.箱](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingkong-box-us.jpg), [U.S.箱の裏](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingkong-box-us-back.jpg)
