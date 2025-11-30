@@ -18,7 +18,7 @@ The Ark diecasts are a subtle pleasure to be slowly savored. With the exception 
 
 Perhaps the most amusing aspect of these toys is that, in spite of their awe-inspiring range of play value, they look very little like the actual monsters they're supposed to portray. With the exception of one piece, King Joe, every single Ark diecast is a "mechanized" version of a fleshy giant monster. Perhaps it was felt that "straight" portrayals wouldn't be interesting enough for the kids, or that diecast couldn't accurately capture the feel of a rubbery monster; perhaps the designers were simply hopped-up on methamphetamine and cheap sake. Whatever the case, it led to a series of the most creatively gimmick-packed toys ever produced.
 
-![Kong plane launch.](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-paragraph5.gif)
+![Ark logo.](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-paragraph5.gif)
 
 Consider the bizarre **King Kong** piece. As if to highlight his primitive nature, the toy comes with a prisoner's ball-and-chain restraint and a pair of spring loaded knives that thrust forth from his nipples at the caress of a switch. And instead of providing the toy with Kong's trademark airplanes to snatch out of the sky, Ark rigged King Kong to actually launch a large cardboard glider from a hole in his stomach. The genius of Ark's diecasts is their abstraction, their impression, their distilled "essence of kaiju" that highlights the **FEEL** rather than the **LOOK** of a given monster. They combine every facet of a character's being into a single form. They are diecast by way of **Picasso**.
 
