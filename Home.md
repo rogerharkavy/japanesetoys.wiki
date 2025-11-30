@@ -25,12 +25,12 @@ Welcome to the japanesetoys wiki!
 - Ansony
 - Aoshin
 - Apex
-- Ark (English)
-- Ark (日本語)
+- [Ark (English)](Ark-(English))
+- [Ark (日本語)](Ark-(日本語))
 - Banso
 - Big Bear
-- Bullmark (English)
-- Bullmark (日本語)
+- [Bullmark (English)](Bullmark-(English))
+- [Bullmark (日本語)}(Bullmark (日本語))
 - Clover
 - Eidai
 - Fuji
@@ -65,7 +65,7 @@ Welcome to the japanesetoys wiki!
 # Diecast Toy Brands
 
 - Bandai High Complete Models
-- Popy Chogokin and Popynika
+- [Popy Chogokin and Popynika](Popy-Chogokin-and-Popynika)
 - Takatoku Kanzen Henkei
 - Yutaka Getta Robo Go
 
