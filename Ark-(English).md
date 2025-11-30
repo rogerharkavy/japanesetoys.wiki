@@ -42,8 +42,7 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **03: Mecha Black King**: Saddled with the unlikely nickname of "Yojimbo-Kaiju" ("Bodyguard Monster"), Black King is one of the rarest pieces in the Ark lineup. It also features an extremely fragile waist joint that is very, very easily broken. The upper torso rotates when a gear on his stomach is turned. The angular, aggressive sculpt of the head is satisfyingly fierce.
 
-  * Images: toy, inner box, box, box back,
-  * Images: color variations, box - color variations
+  * Images: [toy](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-toy.jpg), [inner box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-innerbox.jpg), [inner box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box.jpg), [box back](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box-back.jpg), [color variations](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-toy.jpg), [box - color variations](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mechablackking-box-back.jpg)
 
 * **03: Mecha Red King**: Just as with Black King, Red King's waist-joint is exceedingly fragile. In fact, this difficult-to-find toy is said to be a "brother piece" to Black King (and even features a nearly identical serial number), but there is very little common mold-use between the two besides the waist and biceps. Red King's eight-chambered, dial-actuated gatling missile launcher is a perennial favorite. Although Ark gave him the ferocious-sounding nickname of "Skull Monster," his head actually resembles that of a cow or sheep....
 
