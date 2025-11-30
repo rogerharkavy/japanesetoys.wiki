@@ -34,7 +34,7 @@
 
 * **01: King Joe (Version 1)**: キングジョーは最初のアークロンである。ポピー版のように合体することはできない｡ 全体は、塗料を使用せずに鈍い光を放つ亜鉛合金から作られ、工業から出たばかりのような感じを与える。この初期版は多量に輸出されなかった。
 
-  * イメージ: 玩具, 箱
+  * イメージ: [玩具](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingjoe-version1-toy.jpg), [箱](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-kingjoe-version1-box.jpg)
 
 * **01: King Joe (Version 2)**: キングジョーには二つのバージョンがある。初期版は番組に出たものに近いけれど、後期版は太ももや上腕が赤いプラスチックに変更され、まるでピエロに見える。残念ながら、アメリカではこのセカンドバージョンしか発売されなかった。
 
