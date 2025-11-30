@@ -17,8 +17,29 @@ The original Japanese packaging for the Ark diecasts is incredibly colorful and 
 
 * **01: King Joe (Version 1)**: King Joe was produced in two variations. This first version is a decent rendition of the famed Ultraman villain, although it doesn't disassemble as the more accurate Popy version does. This piece was the first of the Ark diecasts and is the only one of the series to be sold in a solid box without a window. It was only available in a Japanese-language box.
 
-* Images: toy, box
+  * Images: toy, box
 
 * **01: King Joe (Version 2)**: This is the second, later version of King Joe. For some reason, Ark felt the need to totally rework the toy by repainting the head and replacing the thighs and forearms with chunky red plastic pieces. The effect of the change is underwhelming -- where the first version has a subtle, understated charm, the "remake" manages to look like Ultra-Kaiju by way of Bozo the Clown. Both versions were available in Japan, but only this second version made it to U.S. shelves.
 
-* **02: Mecha Baltan Seijin**:
+  * Images: box
+
+* **02: Mecha Baltan Seijin**: "Mecha Baltan" was kind of an odd choice for the name of this toy, as it's the most accurately non-mechanical portrayal of the bunch. It also looks nothing like the actual "Mecha-Baltan" that appeared in later episodes of the Ultraman series. Whatever. In any event, although it's a relatively common piece in the 'States, it's highly sought after in Japan.
+
+  * Images: toy, inner box, box, U.S. box, U.S. box back
+
+* **03: Mecha Black King**: Saddled with the unlikely nickname of "Yojimbo-Kaiju" ("Bodyguard Monster"), Black King is one of the rarest pieces in the Ark lineup. It also features an extremely fragile waist joint that is very, very easily broken. The upper torso rotates when a gear on his stomach is turned. The angular, aggressive sculpt of the head is satisfyingly fierce.
+
+  * Images: toy, inner box, box, box back,
+  * Images: color variations, box - color variations
+
+* **03: Mecha Red King**: Just as with Black King, Red King's waist-joint is exceedingly fragile. In fact, this difficult-to-find toy is said to be a "brother piece" to Black King (and even features a nearly identical serial number), but there is very little common mold-use between the two besides the waist and biceps. Red King's eight-chambered, dial-actuated gatling missile launcher is a perennial favorite. Although Ark gave him the ferocious-sounding nickname of "Skull Monster," his head actually resembles that of a cow or sheep....
+
+  * Images: toy, toy - color variation, box
+
+* **04: Mecha Gomora**: This is quite possibly the most abstract portrayal out of the entire bunch. Gomora's hands have been replaced with shovels, his neck can extend to twice its length, and the body features a tiny (and easily broken) spring-powered car that can attach to the chest. The name can also be romanized as "Gomola."
+
+  * Images: toy
+
+* **04: King Kong**: Although it was sold in the USA under the generic name of "Mech-Gorilla," in Japan this piece was a licensed portrayal of the famous American monster. It is also the only piece in the Ark lineup that is not related to the Ultraman series. The American version did not include the ball-and-chain accessory. King Kong is also the main piece of circumstantial evidence linking Ark to Bullmark: the license info in the Ark catalog lists Takara and Mego as copyright holders, with Bullmark as the producer.
+
+  * Images: toy, box back, U.S. box, U.S. box back
