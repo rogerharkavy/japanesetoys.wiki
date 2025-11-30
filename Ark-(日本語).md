@@ -50,7 +50,7 @@
 
 * **03: Mecha Red King**: メカレッドキングはアメリカでは一番人気のあるアークロンだ。アークは「どくろ怪獣」というニックネームをつけたが、頭はどくろというより、羊か牛のようにみえる。ブラックキングから開発されたようで、商品番号も同じである。兄貴分のブラックキングと同じように、胴体の関節が壊れやすすぎる。
 
-  * イメージ: 玩具, 箱
+  * イメージ: [玩具](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-toy.jpg), [玩具 - カラーバリエーション](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-toy-variations.jpg), [箱](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-mecharedking-box.jpg)
 
 * **04: Mecha Gomora**: アークロンシリーズにおいて、メカゴモラは実際のキャラクターから一番抽象的にデフォルメされたものだろう。普通の手の代わりに、重機みたいなシャベルが接続され、首がクレーンのように伸ばすことができる。
 
