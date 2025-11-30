@@ -42,7 +42,7 @@
 
 * **02: Mecha Baltan Seijin**: なぜ「メカバルタン」という名前をこのキャラクターにつけたのかな？ アークロンシリーズの中で、これは一番「有機体」の印象があって、ウルトラマンシリーズに出てきた実際の「メカバルタン星人」に全然似ていない。この玩具は日本で人気が高そうだけど、アメリカ人のコレクターはあまり興味がない。
 
-  * イメージ: 玩具, 箱の中身, U.S. 箱, U.S. 箱の裏
+  * イメージ: [玩具](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-toy.jpg), [箱の中身](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-innerbox.jpg), [box](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-box-japan.jpg), [U.S. 箱](https://github.com/rogerharkavy/japanesetoys/blob/main/ark-baltanseijin-box-us.jpg), [U.S. 箱の裏]
 
 * **03: Mecha Black King**: このメカブラックキングは頭が角張っていて、なんだか「用心棒怪獣」というすごいニックネームもつけて、アークロンの中の一番激しい姿だ。けれど、胴体の回転関節がものすごく壊れやすくて、衝撃を受けたらパッケージの中でも壊れる。箱に「破損注意！」と書きたいもの。
 
