@@ -27,7 +27,7 @@ Welcome to the japanesetoys wiki!
 
 # Diecast Toys
 
-**The following Wiki pages were ported over from the ToyboxDX Datafiles with permission from the authors.**
+The following Wiki pages were ported over from the ToyboxDX Datafiles with permission from the authors.
 
 ## Manufacturers
 
