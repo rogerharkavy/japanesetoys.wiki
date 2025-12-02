@@ -1,5 +1,8 @@
 text
 
+| Image | Number | Name | Series |
+| ----- | ------ | ---- | ------ |
+
 | Header 1 | Header 2 | Header 3 |
 | :------- | :------: | -------: |
 | Left     | Centered | Right    |
