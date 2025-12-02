@@ -69,7 +69,7 @@ Welcome to the japanesetoys wiki!
 
 # Diecast Toy Brands
 
-- Bandai High Complete Models
+- [Bandai High Complete Models](Bandai-High-Complete-Models)
 - [Popy Chogokin and Popynika](Datafile-‐-Popy-Chogokin-and-Popynika)
 - Takatoku Kanzen Henkei
 - Yutaka Getta Robo Go
