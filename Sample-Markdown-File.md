@@ -44,6 +44,13 @@ Sample blockquote:
 >
 > Second sample blockquote text paragraph.
 
+Sample table:
+
+| Header 1 | Header 2 | Header 3 |
+| -------- | -------- | -------- |
+| Text A   | Text B   | Text C   |
+| Text D   | Text E   | Text F   |
+
 Sample horizontal rule:
 
 ***
