@@ -12,6 +12,11 @@ Welcome to the japanesetoys wiki!
 - [Bullmark (Vintage) Standard Size Kameba (カメーバ-)](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
 - [Bullmark (Vintage) Standard Size Alien Icarus (イカルス星人)](Bullmark-(Vintage)-Standard-Size-Alien-Icarus-(イカルス星人))
 
+# Vinyl Toy Brands
+
+- (Iwakura Godzilla Bullmark Legends)[Iwakura-Godzilla-Bullmark-Legends]
+- (Soul Of Bullmark)[Soul-Of-Bullmark]
+
 # Character Files
 
 - [King Godzilla ‐ King Godoras ‐ King Godras (キングゴジラ ‐ キングゴドラス)](King-Godzilla-‐-King-Godoras-‐-King-Godras-(キングゴジラ-‐-キングゴドラス))
