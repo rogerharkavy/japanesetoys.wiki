@@ -1,31 +1,35 @@
 Welcome to the japanesetoys wiki!
 
-# Vinyl Toy Manufacturers
+# Vinyl Toys
+
+## Manufacturers
 
 - [Marusan (Vintage)](Marusan-(Vintage))
 - [Bullmark (Vintage)](Bullmark-(Vintage))
 - [Marusan (Modern)](Marusan-(Modern))
 - [Bullmark (Modern)](Bullmark-(Modern))
 
-# Individual Vinyl Toys
+## Individual Toys
 
 - [Bullmark (Vintage) Standard Size Kameba (カメーバ-)](Bullmark-(Vintage)-Standard-Size-Kameba-(カメーバ-))
 - [Bullmark (Vintage) Standard Size Alien Icarus (イカルス星人)](Bullmark-(Vintage)-Standard-Size-Alien-Icarus-(イカルス星人))
 
-# Vinyl Toy Brands
+## Toy Brands
 
 - [Iwakura Godzilla Bullmark Legends](Iwakura-Godzilla-Bullmark-Legends)
 - [Soul Of Bullmark](Soul-Of-Bullmark)
 
-# Character Files
+## Character Files
 
 - [King Godzilla ‐ King Godoras ‐ King Godras (キングゴジラ ‐ キングゴドラス)](King-Godzilla-‐-King-Godoras-‐-King-Godras-(キングゴジラ-‐-キングゴドラス))
 
 ***
 
+# Diecast Toys
+
 **The following Wiki pages were ported over from the ToyboxDX Datafiles with permission from the authors.**
 
-# Diecast Toy Manufacturers
+## Manufacturers
 
 - Ansony
 - Aoshin
@@ -67,18 +71,18 @@ Welcome to the japanesetoys wiki!
 - Wood
 - Yonezawa
 
-# Diecast Toy Brands
+## Toy Brands
 
 - [Bandai High Complete Models](Bandai-High-Complete-Models)
 - [Popy Chogokin and Popynika](Datafile-‐-Popy-Chogokin-and-Popynika)
 - Takatoku Kanzen Henkei
 - Yutaka Getta Robo Go
 
-# Model Kit Brands
+## Model Kit Brands
 
 - Marusan Plamodels
 
-# Robot TV Show Toys
+## Robot TV Shows
 
 - Aura Battler Dunbine
 - Fang of the Sun Dougram
