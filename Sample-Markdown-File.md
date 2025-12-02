@@ -1,30 +1,28 @@
 # Sample Title (H1)
 
-Sample Body Text
-
-**Bolded Sample Body Text**
-
-*Italicized Sample Body Text*
-
 ## Sample Subtitle (H2)
-
-Sample Body Text
-
-**Bolded Sample Body Text**
-
-*Italicized Sample Body Text*
 
 ### Sample Heading (H3)
 
-Sample Body Text
+#### Sample Subheading (H4)
 
-**Bolded Sample Body Text**
+##### Sample Section (H5)
 
-*Italicized Sample Body Text*
+###### Sample Subsection (H6)
+
+Sample body text.
+
+**Bolded sample body text.**
+
+*Italicized sample body text.*
+
+`Monospace sample body text.`
+
+Sample hyperlink:
 
 [link to GitHub](https://github.com/)
 
-Bulleted lists:
+Sample bulleted list:
 
 * bullet
     * bullet
@@ -32,7 +30,7 @@ Bulleted lists:
 * bullet
 * bullet
 
-Numbered lists:
+Sample numbered list:
 
 1. number
     * bullet
@@ -40,14 +38,16 @@ Numbered lists:
 2. number
 3. number
 
-Blockquote:
+Sample blockquote:
 
-> Sample Blockquote Text
+> First sample blockquote text paragraph.
+>
+> Second sample blockquote text paragraph.
 
-Horizontal rule:
+Sample horizontal rule:
 
 ***
 
-Embedded image:
+Sample embedded image:
 
 ![Mudbelly coffee.](https://i.imgur.com/cDQI8qw.jpeg)
