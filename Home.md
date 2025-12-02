@@ -14,8 +14,8 @@ Welcome to the japanesetoys wiki!
 
 # Vinyl Toy Brands
 
-- (Iwakura Godzilla Bullmark Legends)[Iwakura-Godzilla-Bullmark-Legends]
-- (Soul Of Bullmark)[Soul-Of-Bullmark]
+- [Iwakura Godzilla Bullmark Legends](Iwakura-Godzilla-Bullmark-Legends)
+- [Soul Of Bullmark](Soul-Of-Bullmark)
 
 # Character Files
 
