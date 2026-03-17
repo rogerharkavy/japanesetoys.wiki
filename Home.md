@@ -1,1 +1,1 @@
-The Japanese Toy Wiki is now located [https://rogerharkavy.github.io/japanesetoywiki/](here).
+The Japanese Toy Wiki is now located [here](https://rogerharkavy.github.io/japanesetoywiki/).
